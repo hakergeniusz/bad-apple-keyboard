@@ -1,3 +1,9 @@
+/*
+ * This file is part of mpv. Licensed under LGPL-2.1-or-later, like mpv.
+ * SPDX-License-Identifier: LGPL-2.1-or-later
+ * See LICENSE-LGPL-2.1 in the repository root for the full license text.
+ */
+
 /* Generated key sampling rects: {slot, x0, x1, y0, y1} into 128x64 RGB24. */
 #pragma once
 #define RGBKB_NUM_KEYS 87

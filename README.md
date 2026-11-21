@@ -1,6 +1,7 @@
 # bad-apple-keyboard
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: GPL-2.0-or-later](https://img.shields.io/badge/License-GPL--2.0--or--later-blue.svg)](LICENSE)
+[![mpv VO: LGPL-2.1-or-later](https://img.shields.io/badge/mpv%20VO-LGPL--2.1--or--later-blue.svg)](LICENSE-LGPL-2.1)
 
 Play video on an **SPC Gear GK630K** keyboard's per-key RGB — including a
 custom **`--vo=rgb-keyboard` video output for mpv**. No Windows software needed.
@@ -119,3 +120,19 @@ ffmpeg -i bad_apple.mkv -vf fps=30,scale=128:64 -pix_fmt rgb24 -f rawvideo frame
 python3 tools/make_frames.py   # -> data/badapple.kbd
 python3 play_badapple.py       # 30 fps stream, then returns to stored profile
 ```
+
+## License
+
+- The project's own code and docs are **GPL-2.0-or-later** — see [LICENSE](LICENSE).
+- The mpv video-output files in `mpv-vo/` are part of mpv and remain
+  **LGPL-2.1-or-later** — see [LICENSE-LGPL-2.1](LICENSE-LGPL-2.1) and the
+  header in `mpv-vo/vo_rgb_keyboard.c`.  `tools/build_mpv.sh` patches an
+  upstream mpv checkout (GPL-2.0-or-later); `mpv-bin` is gitignored and is not
+  distributed by this repo.
+- `research/hivectl-*.py` adapt MIT-licensed material from
+  [hivectl](https://github.com/omsingh02/hivectl) (Copyright (c) 2026 Om Singh).
+- `data/badapple.kbd` is derived from the third-party "Bad Apple!!" video and
+  is not covered by the software licenses above.
+
+Full provenance and preserved notices: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+Earlier MIT-licensed copies remain under their original grant.

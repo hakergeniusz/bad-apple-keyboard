@@ -5,3 +5,5 @@ research/*.bin
 __pycache__/
 *.pyc
 mpv-bin
+# stray script(1) transcripts from local test runs
+typescript

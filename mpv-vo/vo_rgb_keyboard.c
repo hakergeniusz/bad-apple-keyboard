@@ -8,6 +8,8 @@
  * CMD_END_FRAME (0x13). RAM only, no EEPROM wear.
  *
  * This file is part of mpv. Licensed under LGPL-2.1-or-later, like mpv.
+ * SPDX-License-Identifier: LGPL-2.1-or-later
+ * See LICENSE-LGPL-2.1 in the repository root for the full license text.
  */
 
 #include <stdio.h>
