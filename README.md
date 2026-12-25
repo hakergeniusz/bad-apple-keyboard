@@ -10,6 +10,10 @@ Reverse engineered from scratch: the board is an **Evision 3299:4E5A** device
 speaking the Evision vendor HID protocol (same family as Kreo Hive 98 —
 thanks to [hivectl](https://github.com/omsingh02/hivectl) for documenting it).
 
+A native **GTK4 / libadwaita GUI controller** for the same keyboard lives in
+[`gk630k-rgb/`](gk630k-rgb/) (MIT-licensed, independent Rust implementation
+with profiles, per-key live editing and live effects).
+
 ## Protocol (Evision, USB 3299:4E5A, HID interface 1)
 
 - 64-byte packets, report ID `0x04`:
@@ -124,6 +128,10 @@ python3 play_badapple.py       # 30 fps stream, then returns to stored profile
 ## License
 
 - The project's own code and docs are **GPL-2.0-or-later** — see [LICENSE](LICENSE).
+- The `gk630k-rgb/` GUI app subdirectory is a separate, independent work under
+  the **MIT** license — see [`gk630k-rgb/LICENSE`](gk630k-rgb/LICENSE) and
+  [`gk630k-rgb/THIRD_PARTY_NOTICES.md`](gk630k-rgb/THIRD_PARTY_NOTICES.md).
+  It does not include or link against `mpv-vo/`.
 - The mpv video-output files in `mpv-vo/` are part of mpv and remain
   **LGPL-2.1-or-later** — see [LICENSE-LGPL-2.1](LICENSE-LGPL-2.1) and the
   header in `mpv-vo/vo_rgb_keyboard.c`.  `tools/build_mpv.sh` patches an

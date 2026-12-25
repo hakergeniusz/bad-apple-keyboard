@@ -1,0 +1,5 @@
+# Default target dir on the remote cache; `CARGO_TARGET_DIR` env (or ./build.sh)
+# overrides it. Note: ~/.local/bin/cargo exports CARGO_TARGET_DIR by default, so
+# prefer ./build.sh or ./run.sh when building.
+[build]
+target-dir = "/mnt/remote-cache/rust-build-cache/gk630k-rgb"

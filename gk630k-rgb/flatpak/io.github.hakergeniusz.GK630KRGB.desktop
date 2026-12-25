@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=GK630K RGB
+Comment=Control RGB lighting on the SPC Gear GK630K keyboard
+Exec=gk630k-rgb
+Icon=io.github.hakergeniusz.GK630KRGB
+Terminal=false
+Type=Application
+Categories=Settings;HardwareSettings;Utility;
+Keywords=keyboard;rgb;lighting;gk630k;spc;evision;
+StartupNotify=true
