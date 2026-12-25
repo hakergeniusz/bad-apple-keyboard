@@ -78,3 +78,14 @@ shadow-art video.  It is a **sample derived from a third-party audiovisual
 work** and is not covered by this repository's software licenses.  Check the
 rights to that video before redistributing the sample or publishing videos
 made with it; the coding tools themselves are unaffected.
+
+## 5. GTK4/libadwaita app (`gk630k-rgb/`)
+
+`gk630k-rgb/` is a separate Rust implementation of a keyboard controller for
+the same GK630K hardware. Its own source is licensed **MIT** (see
+`gk630k-rgb/LICENSE`). It does not include, copy or link against the
+LGPL-2.1-or-later mpv VO files or mpv itself; it links dynamically to the
+system GTK 4 and libadwaita libraries (LGPL-2.1-or-later). Its protocol and
+layout research was ported from this repository's own Python scripts
+(`gk630k.py`, `gk630k_layout.py`, `plasma.py`, `fire.py`) and therefore also
+carries the hivectl MIT notice; see `gk630k-rgb/THIRD_PARTY_NOTICES.md`.

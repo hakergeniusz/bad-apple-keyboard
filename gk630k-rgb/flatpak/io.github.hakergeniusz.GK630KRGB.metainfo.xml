@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.hakergeniusz.GK630KRGB</id>
+  <name>GK630K RGB</name>
+  <summary>Control RGB lighting on the SPC Gear GK630K keyboard</summary>
+  <developer id="io.github.hakergeniusz">
+    <name>hakergeniusz</name>
+  </developer>
+  <metadata_license>MIT</metadata_license>
+  <project_license>MIT</project_license>
+  <description>
+    <p>
+      A native GTK4 and libadwaita controller for the SPC Gear GK630K
+      (Evision USB 3299:4E5A) RGB keyboard.
+    </p>
+    <p>
+      It edits the three onboard lighting profiles, paints per-key colors on an
+      ANSI TKL layout with optional live keyboard updates, streams RAM-only live
+      effects (plasma, fire, rainbow wave, breathe and Bad Apple), and can fall
+      back to a persisted mock keyboard when no hardware is attached.
+    </p>
+  </description>
+  <launchable type="desktop-id">io.github.hakergeniusz.GK630KRGB.desktop</launchable>
+  <icon type="local">io.github.hakergeniusz.GK630KRGB.svg</icon>
+  <categories>
+    <category>Settings</category>
+    <category>HardwareSettings</category>
+  </categories>
+  <url type="homepage">https://github.com/hakergeniusz/bad-apple-keyboard</url>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.1.0" date="2026-12-25">
+      <description>
+        <p>Initial release with GTK4/libadwaita UI, live per-key editing, hardware effects and mock keyboard.</p>
+      </description>
+    </release>
+  </releases>
+</component>
